@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" data-en="Worrapong Limsupreeyarat designs and builds websites and business software. Hire me for design, development, or delivery from brief to launch." content="Worrapong Limsupreeyarat รับออกแบบและพัฒนาเว็บไซต์และระบบธุรกิจ เลือกจ้างเฉพาะงานออกแบบ พัฒนาตามแบบ หรือดูแลตั้งแต่คุยโจทย์จนเปิดใช้งาน">
+  <title data-en="Worrapong — Web design and software development">Worrapong — รับออกแบบและพัฒนาเว็บและระบบธุรกิจ</title>
+  <style>
+    :root { color-scheme: dark; --bg:#111714; --panel:#19221d; --line:#3a473e; --ink:#f4f3e7; --muted:#b7c3b9; --lime:#dcfa90; }
+    * { box-sizing:border-box }
+    body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.65 system-ui,"Leelawadee UI",sans-serif }
+    main,header,footer { width:min(1080px,90%); margin:auto }
+    header,footer { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1.2rem 0; border-bottom:1px solid var(--line) }
+    .brand { display:flex; align-items:center; gap:.75rem; font-weight:700 }
+    .mark { padding:.18rem .48rem; background:var(--lime); color:var(--bg); border-radius:4px; font:bold 1.15rem/1.5 monospace }
+    a { color:inherit; text-underline-offset:.25em }
+    .brand,nav a,.button { text-decoration:none }
+    nav { display:flex; flex-wrap:wrap; gap:1.25rem }
+    .languages { display:flex; gap:.2rem }
+    .languages button { padding:.35rem .7rem; font-size:.9rem; color:var(--muted); background:transparent; border:1px solid var(--line) }
+    .languages button[aria-pressed="true"] { background:var(--lime); color:var(--bg) }
+    a:hover,summary:hover { color:var(--lime) }
+    a:focus-visible,button:focus-visible,summary:focus-visible { outline:3px solid var(--lime); outline-offset:4px }
+    section { padding:clamp(2.5rem,7vw,5rem) 0; border-bottom:1px solid var(--line) }
+    .hero { display:grid; grid-template-columns:2fr 1fr; align-items:center; gap:2rem }
+    .eyebrow { color:var(--lime); font:600 .78rem/1.55 ui-monospace,monospace; letter-spacing:.11em; text-transform:uppercase }
+    h1 { font-size:clamp(2.5rem,6.6vw,5.1rem); line-height:1.14; letter-spacing:-.045em; margin:.8rem 0 }
+    h1 span { color:var(--lime) }
+    h2 { font-size:clamp(1.7rem,4vw,2.6rem); margin:.4rem 0 1.1rem; line-height:1.35 }
+    h3 { margin:.4rem 0 }
+    p { color:var(--muted); margin:.6rem 0 1.3rem }
+    .hero p { max-width:55ch }
+    .button,button { display:inline-block; background:var(--lime); color:var(--bg); border:0; border-radius:5px; padding:.65rem 1rem; font:inherit; font-weight:650; cursor:pointer }
+    .button:hover,button:hover { color:var(--bg); background:#edffc4 }
+    aside { padding:1.2rem 0 1.2rem 1.5rem; border-left:2px solid var(--lime) }
+    aside strong { display:block; font-size:1.3rem }
+    .services { display:grid; grid-template-columns:repeat(2,1fr); gap:1.5rem }
+    .service { border-top:1px solid var(--line); padding-top:1rem }
+    .approach { margin-top:1.5rem; border-left:2px solid var(--lime); padding-left:1.25rem }
+    .approach p { max-width:76ch; margin-bottom:0 }
+    .card { padding:clamp(1.2rem,4vw,2.5rem); background:var(--panel); border:1px solid var(--line); border-radius:14px }
+    .tags { color:var(--lime); font: .85rem/1.6 monospace }
+    .signal-board { margin:1.3rem 0 0; padding:clamp(.65rem,2vw,1.5rem); border:1px solid var(--line); border-radius:10px; background:#101813 radial-gradient(#344138 1px,transparent 1px) 0 0/18px 18px }
+    .diagram-layout { display:grid; grid-template-columns:minmax(0,3fr) minmax(12rem,2fr); align-items:center; gap:1.5rem }
+    #diagram { width:100%; height:auto; display:block }
+    .wire { fill:none; stroke:#657b70; stroke-width:2; marker-end:url(#arrow) }
+    .module rect { fill:#1b2921; stroke:#586e5f }
+    .module text { fill:#e7efe4; text-anchor:middle; font:600 16px system-ui,sans-serif }
+    .module .sub { fill:#a9baae; font:11px monospace }
+    .module.on rect { stroke:var(--signal); stroke-width:2.5 }
+    .key { display:flex; flex-wrap:wrap; gap:.3rem 1rem; color:var(--muted); font-size:.85rem }
+    .key b { margin-right:.25rem }
+    .caption { min-height:3.3em; color:var(--ink) }
+    @media(max-width:700px) { .diagram-layout { grid-template-columns:1fr; gap:.5rem } }
+    footer { border:0; color:var(--muted); font-size:.84rem }
+    @media(max-width:700px) { .hero,.services,.flow { grid-template-columns:1fr } header { align-items:flex-start; flex-wrap:wrap } .hero { gap:1rem } section { padding:2.4rem 0 } }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#home"><span class="mark">W/</span> Worrapong</a>
+    <nav aria-label="เมนูหลัก" data-en="Main navigation"><a href="#services" data-en="Services">บริการ</a><a href="#work" data-en="Work">ผลงาน</a><a href="#contact" data-en="Contact">ติดต่อ</a></nav>
+    <div class="languages" role="group" aria-label="ภาษา" data-en="Language">
+      <button type="button" lang="th" aria-label="ภาษาไทย" aria-pressed="true">ไทย</button>
+      <button type="button" lang="en" aria-label="English" aria-pressed="false">English</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <div class="eyebrow" lang="en">Freelance · Design &amp; Development</div>
+        <h1><b data-en="Design &amp; build">ออกแบบและพัฒนา</b><br><span data-en="websites and business software">เว็บและระบบธุรกิจ</span></h1>
+        <p data-en="I'm Worrapong. I can design a solution for your team to build, turn existing designs into working software, or take your project from the first conversation to launch.">ผม Worrapong ช่วยคุณวางแบบให้ทีมไปพัฒนาต่อ รับช่วงเขียนโค้ดจากแบบที่มี หรือดูแลทั้งโปรเจกต์ตั้งแต่คุยโจทย์จนเปิดใช้งาน</p>
+        <a class="button" href="#contact" data-en="Discuss your project ↗">คุยเรื่องโปรเจกต์ ↗</a>
+      </div>
+      <aside><div class="eyebrow" lang="en">Engineer profile</div><strong>Worrapong Limsupreeyarat</strong>Bangkok, Thailand<p data-en="I've built trading platforms, e-commerce systems, and internal tools.">มีประสบการณ์พัฒนาระบบซื้อขาย อีคอมเมิร์ซ และเครื่องมือภายในองค์กร</p></aside>
+    </section>
+    <section id="services">
+      <div class="eyebrow">01 / Services</div><h2 data-en="Ways we can work together">เลือกจ้างได้ตามโจทย์ของคุณ</h2>
+      <div class="services">
+        <div class="service"><h3 data-en="Design for your team to build">ออกแบบอย่างเดียว</h3><p data-en="We'll map how people will use the product. You'll get wireframes or a system diagram and a clear scope your team can build from.">ถ้ายังไม่แน่ใจว่าต้องสร้างอะไร เราจะไล่ขั้นตอนการใช้งานด้วยกัน แล้วสรุปเป็นโครงหน้าจอหรือแผนผังระบบ พร้อมขอบเขตงานให้ทีมของคุณนำไปพัฒนาต่อ</p></div>
+        <div class="service"><h3 data-en="Build on what you have">พัฒนาตามแบบหรือต่อยอดระบบเดิม</h3><p data-en="Already have designs or a working system? I can build a web page from your mockup, add an admin screen, or connect an external API to your database.">ถ้ามีแบบหรือระบบอยู่แล้ว ผมรับพัฒนาเป็นส่วน ๆ เช่น ทำหน้าเว็บตามแบบ เพิ่มหน้าจอหลังบ้าน หรือเชื่อม API ภายนอกเข้ากับฐานข้อมูลเดิม</p></div>
+        <div class="service"><h3 data-en="From brief to launch">ออกแบบและพัฒนาครบวงจร</h3><p data-en="We'll decide what belongs in the first release. I'll design the screens and system, build and test it with you, then deploy it and hand over the code.">ถ้าต้องการคนดูแลตั้งแต่ต้น ผมช่วยกำหนดฟีเจอร์รุ่นแรก ออกแบบหน้าจอและระบบ พัฒนา ทดสอบร่วมกับคุณ แล้วนำขึ้นใช้งานพร้อมส่งมอบโค้ด</p></div>
+        <div class="service"><h3 data-en="Lead your development team">บริหารทีมพัฒนาและดูแลการส่งมอบ</h3><p data-en="If you already have developers, I can lead the team. We'll agree on what each release needs to deliver. I'll prioritize and assign the work, help resolve blockers, and review each release with you against the agreed criteria.">ถ้าคุณมีทีมพัฒนาอยู่แล้ว ผมช่วยนำทีมได้ โดยตกลงกับคุณก่อนว่าแต่ละรอบต้องส่งมอบอะไร แล้วจัดลำดับงาน แบ่งหน้าที่ และช่วยทีมแก้ปัญหาที่ทำให้งานติดขัด เมื่อจบรอบ เราจะตรวจผลงานร่วมกันตามเกณฑ์ที่ตกลงไว้</p></div>
+      </div>
+      <div class="approach">
+        <h3 data-en="Development Approach">แนวคิดในการพัฒนา</h3>
+        <p data-en="User needs guide the design. AI helps compare options and draft tests. Engineers make the decisions and review the work before delivery.">ออกแบบจากความต้องการของผู้ใช้ ใช้ AI ช่วยเปรียบเทียบทางเลือกและร่างชุดทดสอบ โดยวิศวกรเป็นผู้ตัดสินใจและตรวจงานก่อนส่งมอบ</p>
+      </div>
+    </section>
+    <section id="work">
+      <div class="eyebrow">02 / Selected work</div><h2 data-en="Featured project">ตัวอย่างผลงาน</h2>
+      <article class="card">
+        <div class="eyebrow">Case study · Data integration</div><h3 lang="en">Market Cap Sync</h3>
+        <p data-en="This service fetches market cap data on a schedule so teams can compare assets and rank trading pairs using the same source. If a sync fails, internal systems can still read the last stored snapshot.">ระบบดึงข้อมูลมูลค่าตลาดตามรอบเวลา เพื่อให้ทีมเปรียบเทียบสินทรัพย์และจัดลำดับคู่ซื้อขายได้จากแหล่งข้อมูลเดียวกัน หากดึงข้อมูลรอบใหม่ไม่สำเร็จ ระบบภายในยังอ่านข้อมูลที่เก็บไว้ก่อนหน้าได้</p>
+        <span class="tags">Go · PostgreSQL · REST API · Cron</span>
+        <figure class="signal-board">
+          <div class="eyebrow">Signal trace / Market Cap Sync</div>
+          <div class="diagram-layout">
+            <svg id="diagram" viewBox="0 0 400 346" role="img" aria-labelledby="trace-title trace-desc">
+              <title id="trace-title" data-en="One Market Cap Sync cycle">เส้นทางข้อมูลหนึ่งรอบของ Market Cap Sync</title>
+              <desc id="trace-desc" data-en="Cron reads the enabled currencies and requests data from the external API. The response passes through Go and the repository to PostgreSQL. Internal systems then read the latest snapshot for each currency.">Cron อ่านสกุลเงินเพื่อขอข้อมูลจาก API ภายนอก ข้อมูลตอบกลับผ่าน Go และ Repository ไปยัง PostgreSQL จากนั้นระบบภายในอ่าน snapshot ล่าสุดแยกตามสกุลเงิน</desc>
+              <defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#9eafa3"/></marker></defs>
+              <g id="wires">
+                <path class="wire" d="M155 32H245"/><path class="wire" d="M315 55V85"/>
+                <path class="wire" d="M245 108H155"/><path class="wire" d="M85 131V161"/>
+                <path class="wire" d="M155 184H245"/>
+                <path class="wire" d="M315 207V222Q315 230 307 230H208Q200 230 200 238V242"/>
+                <path class="wire" d="M130 265H93Q85 265 85 273V295"/>
+                <path class="wire" d="M270 265H307Q315 265 315 273V295"/>
+              </g>
+              <g id="modules"></g>
+              <g id="packets" visibility="hidden" aria-hidden="true"><circle r="4.5"/><circle r="4.5"/></g>
+            </svg>
+            <figcaption>
+              <div class="eyebrow">Playback / Simulation</div>
+              <h3 data-en="Follow one sync cycle">ตามรอยข้อมูลหนึ่งรอบ</h3>
+              <div class="key"><span><b style="color:#dcfa90">●</b><span data-en="Request">คำขอ</span></span><span><b style="color:#78dbef">●</b><span data-en="Response">ข้อมูลตอบกลับ</span></span><span><b style="color:#ffc383">●</b><span data-en="Store / read">จัดเก็บ / อ่าน</span></span></div>
+              <p class="caption" id="status" role="status">เริ่มที่ Cron แล้วตามจุดสัญญาณไปตามลูกศรจนถึงระบบที่ใช้ข้อมูล</p>
+              <button type="button" id="play">▶ เล่นเส้นทางข้อมูล</button>
+              <p><small data-en="Simulation, not live data.">แผนภาพจำลอง ไม่ใช่ข้อมูลสด</small></p>
+            </figcaption>
+          </div>
+        </figure>
+      </article>
+    </section>
+    <section id="contact"><div class="eyebrow">03 / Contact</div><h2 data-en="Tell me about your project">เล่าโจทย์ของคุณให้ผมฟัง</h2>
+      <p data-en="No spec needed. Tell me who will use your site or system and what they need to do. If you already have designs or an existing system, we can start there.">ยังไม่มีสเปกก็เริ่มคุยได้ครับ เล่าว่าใครจะใช้เว็บหรือระบบนี้ และอยากให้เขาทำอะไรได้บ้าง ถ้ามีแบบหรือระบบเดิม ส่งมาเป็นจุดเริ่มต้นได้เลย</p>
+      <a class="button" href="https://www.linkedin.com/in/worrapong-limsupreeyarat-0a000418a" data-en="Contact Worrapong on LinkedIn ↗">ติดต่อ Worrapong ทาง LinkedIn ↗</a>
+      <p><span data-en="Email:">อีเมล:</span> <a href="mailto:worrapong.lims@gmail.com">worrapong.lims@gmail.com</a></p>
+    </section>
+  </main>
+  <footer><span>Worrapong Limsupreeyarat</span><a href="#home" data-en="Back to top ↑">กลับขึ้นด้านบน ↑</a></footer>
+  <script>
+    const diagram = document.querySelector('#diagram');
+    const svgNS = diagram.namespaceURI;
+    const nodes = [
+      [85,32,'Cron','scheduled trigger'], [315,32,'Currency filter','active quotes'],
+      [315,108,'External API','single provider'], [85,108,'Go Service','process response'],
+      [85,184,'Repository','insert records'], [315,184,'PostgreSQL','snapshot history'],
+      [200,265,'Latest query','currency + source'], [85,318,'Internal APIs','consumer A'],
+      [315,318,'Business logic','consumer B']
+    ].map(([x,y,title,sub]) => {
+      const group = document.createElementNS(svgNS,'g');
+      group.setAttribute('transform',`translate(${x} ${y})`);
+      group.setAttribute('class','module');
+      group.innerHTML = `<rect x="-70" y="-23" width="140" height="46" rx="7"/><text y="-1">${title}</text><text class="sub" y="15">${sub}</text>`;
+      diagram.querySelector('#modules').append(group);
+      return group;
+    });
+    const scenes = [
+      [[0],[0,1],'#dcfa90','Cron เริ่มรอบซิงก์และอ่านสกุลเงินที่เปิดใช้'],
+      [[1],[1,2],'#dcfa90','ส่งคำขอไปยังผู้ให้บริการ โดยกรองเฉพาะสกุลเงินที่เปิดใช้'],
+      [[2],[2,3],'#78dbef','ผู้ให้บริการส่งข้อมูลมูลค่าตลาดกลับมายัง Go Service'],
+      [[3],[3,4],'#78dbef','Go ประมวลผลข้อมูลแล้วส่งให้ Repository'],
+      [[4],[4,5],'#ffc383','Repository เพิ่ม snapshot ใหม่ โดยไม่เขียนทับประวัติเดิม'],
+      [[5],[5,6],'#ffc383','เลือก snapshot ที่มี created_at ล่าสุด แยกตามสกุลเงินและแหล่งที่มา'],
+      [[6,7],[6,7,8],'#ffc383','Internal APIs และ Business Logic อ่านข้อมูลล่าสุดไปใช้งาน']
+    ];
+    const wires = [...diagram.querySelectorAll('.wire')];
+    const lengths = wires.map(path => path.getTotalLength());
+    const packets = [...diagram.querySelectorAll('#packets circle')];
+    const play = document.querySelector('#play');
+    const statusText = document.querySelector('#status');
+    const duration = 2600;
+    let elapsed = 0, previous = null, frame = null, current = -1;
+    const englishScenes = [
+      'Cron starts the sync and reads the enabled quote currencies.',
+      'The request asks the provider for data on those currencies only.',
+      'The provider returns market cap data to the Go service.',
+      'Go processes the response and passes the data to the repository.',
+      'The repository adds a snapshot without overwriting existing records.',
+      'For each currency and source, the query selects the snapshot with the latest created_at.',
+      'Internal APIs and business logic read the latest available data.'
+    ];
+    const idleThai = statusText.textContent;
+    const playbackLabels = {
+      th: { idle:'▶ เล่นเส้นทางข้อมูล', running:'Ⅱ หยุดชั่วคราว', paused:'▶ เล่นต่อ', ended:'↻ เล่นอีกครั้ง' },
+      en: { idle:'▶ Play signal trace', running:'Ⅱ Pause', paused:'▶ Resume', ended:'↻ Replay' }
+    };
+    let playbackState = 'idle';
+    function renderPlayback() {
+      const lang = document.documentElement.lang;
+      play.textContent = playbackLabels[lang][playbackState];
+      statusText.textContent = current < 0
+        ? (lang === 'th' ? idleThai : 'Start at Cron and follow the signal to the systems that use the data.')
+        : `${current+1}/${scenes.length} — ${lang === 'th' ? scenes[current][3] : englishScenes[current]}`;
+    }
+    const translations = [...document.querySelectorAll('[data-en]')].map(element => {
+      const attribute = element.hasAttribute('aria-label') ? 'aria-label' : element.matches('meta') ? 'content' : null;
+      return {element, attribute, th:attribute ? element.getAttribute(attribute) : element.textContent};
+    });
+    const languageButtons = document.querySelectorAll('.languages button');
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+      translations.forEach(({element, attribute, th}) => {
+        const text = lang === 'th' ? th : element.dataset.en;
+        if (attribute) element.setAttribute(attribute, text);
+        else element.textContent = text;
+      });
+      languageButtons.forEach(button => button.setAttribute('aria-pressed', button.lang === lang));
+      renderPlayback();
+    }
+    languageButtons.forEach(button => button.addEventListener('click', () => {
+      setLanguage(button.lang);
+      try { localStorage.setItem('worrapong-portfolio-language', button.lang); }
+      catch (error) { console.warn('Could not save language preference:', error); }
+    }));
+    try { if (localStorage.getItem('worrapong-portfolio-language') === 'en') setLanguage('en'); }
+    catch (error) { console.warn('Could not read language preference:', error); }
+    function tick(now) {
+      if (previous !== null) elapsed += now - previous;
+      previous = now;
+      const step = Math.min(Math.floor(elapsed / duration), scenes.length - 1);
+      const [paths, active, color] = scenes[step];
+      if (current !== step) {
+        current = step;
+        diagram.style.setProperty('--signal',color);
+        nodes.forEach((node,i) => node.classList.toggle('on',active.includes(i)));
+        packets.forEach((p,i) => {
+          p.setAttribute('visibility',i < paths.length ? 'visible' : 'hidden');
+          p.setAttribute('fill',color);
+        });
+        renderPlayback();
+      }
+      const progress = Math.min(1, elapsed / duration - step);
+      paths.forEach((index,i) => {
+        const point = wires[index].getPointAtLength(lengths[index] * progress);
+        packets[i].setAttribute('cx',point.x);
+        packets[i].setAttribute('cy',point.y);
+      });
+      if (progress === 1) {
+        packets.forEach(p => p.setAttribute('visibility','hidden'));
+        frame = null;
+        playbackState = 'ended';
+        renderPlayback();
+      } else frame = requestAnimationFrame(tick);
+    }
+    play.addEventListener('click', () => {
+      if (frame !== null) {
+        cancelAnimationFrame(frame);
+        frame = null;
+        playbackState = 'paused';
+      } else {
+        if (elapsed >= scenes.length * duration) elapsed = 0;
+        previous = null;
+        frame = requestAnimationFrame(tick);
+        playbackState = 'running';
+      }
+      renderPlayback();
+    });
+  </script>
+</body>
+</html>
