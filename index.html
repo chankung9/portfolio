@@ -91,14 +91,14 @@
     <section id="work">
       <div class="eyebrow">02 / Selected work</div><h2 data-en="Featured project">ตัวอย่างผลงาน</h2>
       <article class="card">
-        <div class="eyebrow">Case study · Data integration</div><h3 lang="en">Market Cap Sync</h3>
+        <div class="eyebrow">Case study · Data integration</div><h3 lang="en">Asset Data Sync</h3>
         <p data-en="This service fetches market cap data on a schedule so teams can compare assets and rank trading pairs using the same source. If a sync fails, internal systems can still read the last stored snapshot.">ระบบดึงข้อมูลมูลค่าตลาดตามรอบเวลา เพื่อให้ทีมเปรียบเทียบสินทรัพย์และจัดลำดับคู่ซื้อขายได้จากแหล่งข้อมูลเดียวกัน หากดึงข้อมูลรอบใหม่ไม่สำเร็จ ระบบภายในยังอ่านข้อมูลที่เก็บไว้ก่อนหน้าได้</p>
         <span class="tags">Go · PostgreSQL · REST API · Cron</span>
         <figure class="signal-board">
-          <div class="eyebrow">Signal trace / Market Cap Sync</div>
+          <div class="eyebrow">Signal trace / Asset Data Sync</div>
           <div class="diagram-layout">
             <svg id="diagram" viewBox="0 0 400 346" role="img" aria-labelledby="trace-title trace-desc">
-              <title id="trace-title" data-en="One Market Cap Sync cycle">เส้นทางข้อมูลหนึ่งรอบของ Market Cap Sync</title>
+              <title id="trace-title" data-en="One Asset Data Sync cycle">เส้นทางข้อมูลหนึ่งรอบของ Asset Data Sync</title>
               <desc id="trace-desc" data-en="Cron reads the enabled currencies and requests data from the external API. The response passes through Go and the repository to PostgreSQL. Internal systems then read the latest snapshot for each currency.">Cron อ่านสกุลเงินเพื่อขอข้อมูลจาก API ภายนอก ข้อมูลตอบกลับผ่าน Go และ Repository ไปยัง PostgreSQL จากนั้นระบบภายในอ่าน snapshot ล่าสุดแยกตามสกุลเงิน</desc>
               <defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#9eafa3"/></marker></defs>
               <g id="wires">
