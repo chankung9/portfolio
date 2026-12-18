@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Field to Home — กรณีศึกษาออกแบบระบบห่วงโซ่อุปทานการเกษตรและ Smart Balcony Farming" data-en="Field to Home — agricultural supply-chain product design and Smart Balcony Farming engineering case study.">
+  <title data-en="Field to Home | Worrapong — Engineering case study">Field to Home | Worrapong — กรณีศึกษางานวิศวกรรม</title>
+  <link rel="stylesheet" href="assets/case-study.css">
+  <script defer src="assets/case-study.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content" data-en="Skip to content">ข้ามไปยังเนื้อหา</a>
+  <header class="site-header">
+    <a class="brand" href="../../#work"><span class="mark">W/</span> <span>Worrapong</span></a>
+    <nav aria-label="เมนูกรณีศึกษา" data-aria-en="Case study navigation">
+      <a href="#ecosystem" data-en="Ecosystem">ระบบนิเวศ</a>
+      <a href="#experience" data-en="User experience">การใช้งาน</a>
+      <a href="#engineering" data-en="Engineering">วิศวกรรม</a>
+    </nav>
+    <div class="languages" role="group" aria-label="ภาษา" data-aria-en="Language">
+      <button type="button" lang="th" aria-label="ภาษาไทย" aria-pressed="true">ไทย</button>
+      <button type="button" lang="en" aria-label="English" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="vision">
+      <div class="hero-content">
+        <a class="back" href="../../#work" data-en="← Back to portfolio">← กลับไปยัง Portfolio</a>
+        <p class="eyebrow" data-en="Independent product & engineering case study">กรณีศึกษาการออกแบบผลิตภัณฑ์และวิศวกรรม</p>
+        <h1>Field to Home</h1>
+        <p class="lead" data-en="From farm production to the customer's home.">จากแหล่งผลิตถึงบ้านผู้บริโภค</p>
+        <p class="intro" data-en="A proposed digital agriculture ecosystem connecting producers, retailers, logistics providers and consumers through traceable product information and coordinated workflows. Smart Balcony Farming is its first engineering foundation.">แนวคิดระบบนิเวศเกษตรดิจิทัลที่เชื่อมผู้ผลิต ร้านค้า ผู้ให้บริการขนส่ง และผู้บริโภค ผ่านข้อมูลสินค้าที่ตรวจสอบย้อนกลับได้และขั้นตอนการทำงานที่เชื่อมโยงกัน โดยเริ่มจากงานวิศวกรรม Smart Balcony Farming</p>
+        <div class="labels">
+          <span class="pill validated" data-en="Engineering POC">POC วิศวกรรม</span>
+          <span class="pill design" data-en="Supply-chain prototype">ต้นแบบห่วงโซ่อุปทาน</span>
+        </div>
+        <div class="actions">
+          <a class="button primary" href="#ecosystem" data-en="Explore the ecosystem">สำรวจระบบนิเวศ</a>
+          <a class="button secondary" href="https://smart-balcony-farming.pages.dev/" data-en="Live project website">เว็บไซต์โครงการ</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/prototype-overview.jpg" width="1200" height="750" alt="ภาพหน้าจอ Field to Home แสดงหน้าหลักและปุ่มเลือกบทบาทผู้ใช้งาน" data-alt-en="Field to Home prototype home screen with role selection">
+        <figcaption data-en="Actual Field to Home prototype screen, version 7. Browser-local demonstration; no live operational data.">ภาพหน้าจอต้นแบบ Field to Home รุ่นที่ 7 ข้อมูลจำลองภายในเบราว์เซอร์ ไม่ใช่ข้อมูลการดำเนินงานจริง</figcaption>
+      </figure>
+    </section>
+
+    <section id="ecosystem" class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" data-en="Supply chain">ห่วงโซ่อุปทาน</p>
+          <h2 data-en="One product, connected workflows">สินค้าหนึ่งรายการ เชื่อมทุกขั้นตอน</h2>
+        </div>
+        <p data-en="The proposed flow follows a product from production to delivery, with information moving between the responsible roles. This is a design walkthrough, not a live transaction.">ตัวอย่างเส้นทางสินค้าตั้งแต่ผลิตจนถึงจัดส่ง โดยข้อมูลส่งต่อระหว่างผู้รับผิดชอบแต่ละบทบาท เป็นการสาธิตแนวคิด ไม่ใช่ธุรกรรมจริง</p>
+      </div>
+
+      <div class="flow-panel" id="supply-panel">
+        <div class="flow-top">
+          <span class="pill design" data-en="Illustrative lettuce journey">ตัวอย่างเส้นทางผักสลัด</span>
+          <span id="supply-count" class="count">1 / 5</span>
+        </div>
+        <ol class="supply-flow" aria-label="ขั้นตอนห่วงโซ่อุปทาน" data-aria-en="Supply-chain steps">
+          <li><button class="flow-node active" type="button" data-supply="0" aria-pressed="true"><span class="node-icon" aria-hidden="true">01</span><strong data-en="Production">การผลิต</strong><small data-en="Farmer">เกษตรกร</small></button></li>
+          <li><button class="flow-node" type="button" data-supply="1" aria-pressed="false"><span class="node-icon" aria-hidden="true">02</span><strong data-en="Harvest & quality">เก็บเกี่ยวและคุณภาพ</strong><small data-en="Batch records">บันทึกล็อตสินค้า</small></button></li>
+          <li><button class="flow-node" type="button" data-supply="2" aria-pressed="false"><span class="node-icon" aria-hidden="true">03</span><strong data-en="Store & orders">ร้านค้าและคำสั่งซื้อ</strong><small data-en="Stock & fulfillment">สต็อกและจัดสินค้า</small></button></li>
+          <li><button class="flow-node" type="button" data-supply="3" aria-pressed="false"><span class="node-icon" aria-hidden="true">04</span><strong data-en="Logistics">การขนส่ง</strong><small data-en="Agent & driver">ผู้ประสานงานและคนขับ</small></button></li>
+          <li><button class="flow-node" type="button" data-supply="4" aria-pressed="false"><span class="node-icon" aria-hidden="true">05</span><strong data-en="At home">ถึงบ้านลูกค้า</strong><small data-en="Customer">ผู้บริโภค</small></button></li>
+        </ol>
+        <div class="flow-detail">
+          <div><h3 id="supply-heading">ติดตามการผลิต</h3><p id="supply-detail" aria-live="polite">เกษตรกรบันทึกกิจกรรมการปลูกและติดตามสภาพแวดล้อม เพื่อเตรียมข้อมูลสำหรับล็อตสินค้าในอนาคต</p></div>
+          <div class="controls">
+            <button id="supply-prev" type="button" class="button secondary" disabled data-en="Previous">ก่อนหน้า</button>
+            <button id="supply-play" type="button" class="button primary" data-en="Play journey">เล่นเส้นทาง</button>
+            <button id="supply-next" type="button" class="button secondary" data-en="Next">ถัดไป</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-lines">
+        <strong data-en="Product lines explored in the prototype">กลุ่มสินค้าที่สำรวจในต้นแบบ</strong>
+        <ul class="chips">
+          <li data-en="Vegetables">พืชผัก</li><li data-en="Fish">ปลา</li><li data-en="Shrimp">กุ้ง</li><li data-en="Beef">เนื้อวัว</li><li data-en="Pork">เนื้อหมู</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" data-en="User experience">ประสบการณ์ผู้ใช้</p>
+          <h2 data-en="Designed around each role">ออกแบบตามบทบาทและอุปกรณ์</h2>
+        </div>
+        <p data-en="Select a role to see a representative step-by-step workflow. The existing prototype is Thai-first and uses simulated records; the examples below describe its design direction.">เลือกบทบาทเพื่อดูตัวอย่างลำดับการใช้งาน ต้นแบบเดิมใช้ภาษาไทยเป็นหลักและใช้ข้อมูลจำลอง ตัวอย่างด้านล่างอธิบายแนวทางการออกแบบ</p>
+      </div>
+      <div class="role-workspace">
+        <div class="role-tabs" role="group" aria-label="เลือกบทบาท" data-aria-en="Select a role">
+          <button class="role-option" type="button" data-role-key="customer" aria-pressed="true"><strong data-en="Customer">ผู้บริโภค</strong><small data-en="Mobile web">มือถือ</small></button>
+          <button class="role-option" type="button" data-role-key="farmer" aria-pressed="false"><strong data-en="Smart farmer">เกษตรกร</strong><small data-en="PC / mobile web">คอมพิวเตอร์ / มือถือ</small></button>
+          <button class="role-option" type="button" data-role-key="store" aria-pressed="false"><strong data-en="Store">ร้านค้า</strong><small data-en="PC web (proposed)">คอมพิวเตอร์ (แนวทาง)</small></button>
+          <button class="role-option" type="button" data-role-key="agent" aria-pressed="false"><strong data-en="Logistics agent">เจ้าหน้าที่ขนส่ง</strong><small data-en="PC web">คอมพิวเตอร์</small></button>
+          <button class="role-option" type="button" data-role-key="driver" aria-pressed="false"><strong data-en="Logistics driver">พนักงานขับรถ</strong><small data-en="Tablet web">แท็บเล็ต</small></button>
+        </div>
+        <div class="role-detail" id="role-detail" aria-live="polite">
+          <div class="role-heading"><span class="pill design" id="role-device">มือถือ</span><h3 id="role-title">ค้นพบ ติดตาม และซื้อสินค้า</h3><p id="role-summary">ให้ลูกค้าติดตามแหล่งผลิตและประวัติสินค้า ก่อนตัดสินใจสั่งซื้อผ่านช่องทางที่เหมาะสม</p></div>
+          <ol class="role-steps" id="role-steps">
+            <li><h4>ค้นพบสินค้า</h4><p>ดูข้อมูลฟาร์ม สินค้า และกิจกรรมการผลิต</p></li>
+            <li><h4>เก็บความสนใจ</h4><p>บันทึกสินค้าไว้ใน Pin &amp; Bucket ติดตามการเติบโตและการเก็บเกี่ยว</p></li>
+            <li><h4>ซื้อและติดตาม</h4><p>เลือกช่องทางซื้อ ยืนยันคำสั่งซื้อ ติดตามสถานะและประเมินหลังรับสินค้า</p></li>
+          </ol>
+          <p class="role-note" id="role-note">การ Pin แสดงความสนใจเท่านั้น ไม่ใช่คำสั่งซื้อที่ยืนยันแล้ว</p>
+        </div>
+      </div>
+      <p class="access-note" data-en="The full interactive prototype is restricted to authorized viewers. A guided demonstration can be arranged; its access settings remain unchanged.">ต้นแบบแบบโต้ตอบฉบับเต็มจำกัดเฉพาะผู้ได้รับอนุญาต สามารถนัดหมายเพื่อสาธิตได้ โดยยังคงการตั้งค่าสิทธิ์เดิม</p>
+      <a class="inline-link" href="../../#contact" data-en="Request a guided demonstration">ติดต่อเพื่อนัดชมการสาธิต</a>
+    </section>
+
+    <section id="engineering" class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" data-en="Technical foundation">พื้นฐานทางวิศวกรรม</p>
+          <h2>Smart Balcony Farming</h2>
+        </div>
+        <p data-en="A Go-based simulation and backend foundation for reliable observations, safe local decisions, and recoverable telemetry. The current implementation uses virtual devices, not physical irrigation hardware.">พื้นฐาน Go สำหรับการจำลองและระบบ Backend ที่เน้นข้อมูลตรวจสอบได้ การตัดสินใจในเครื่องอย่างปลอดภัย และการส่งข้อมูลย้อนหลังเมื่อเชื่อมต่ออีกครั้ง ปัจจุบันใช้อุปกรณ์เสมือน ไม่ใช่ระบบให้น้ำจริง</p>
+      </div>
+      <div class="metrics">
+        <div><strong>480</strong><span data-en="Simulation steps">ขั้นตอนจำลอง</span></div>
+        <div><strong data-en="5 days">5 วัน</strong><span data-en="Logical simulation time">เวลาจำลองเชิงตรรกะ</span></div>
+        <div><strong>16</strong><span data-en="Documented acceptance scenarios">กรณีทดสอบการยอมรับ</span></div>
+      </div>
+      <p class="source-note" data-en="Figures from the documented Stage 5 integration acceptance: 15-minute logical steps using the real Go backend, virtual node and PostgreSQL. Not physical measurements.">ตัวเลขจากเอกสารการทดสอบการยอมรับ Stage 5: แต่ละขั้นจำลองเวลา 15 นาที โดยใช้ Go Backend โหนดเสมือน และ PostgreSQL จริง ไม่ใช่ค่าที่วัดจากอุปกรณ์จริง</p>
+
+      <div class="flow-panel engineering-panel">
+        <div class="flow-top">
+          <div><span class="pill validated" data-en="Implemented POC architecture">สถาปัตยกรรม POC ที่พัฒนาแล้ว</span></div>
+          <span class="count" data-en="Scenario playback">จำลองสถานการณ์</span>
+        </div>
+        <div class="scenario-select" role="group" aria-label="เลือกสถานการณ์ทางวิศวกรรม" data-aria-en="Select engineering scenario">
+          <button type="button" data-scenario="normal" aria-pressed="true" data-en="Normal operation">ทำงานปกติ</button>
+          <button type="button" data-scenario="offline" aria-pressed="false" data-en="Network disconnected">เครือข่ายขาดการเชื่อมต่อ</button>
+          <button type="button" data-scenario="reconnect" aria-pressed="false" data-en="Network restored">เชื่อมต่ออีกครั้ง</button>
+        </div>
+        <div class="engineering-graph" aria-label="เส้นทางข้อมูล POC" data-aria-en="POC data flow">
+          <div class="graph-zone local-zone">
+            <div class="zone-title" data-en="Local virtual device">โหนดเสมือน (ทำงานในเครื่อง)</div>
+            <div class="graph-node" id="node-model"><strong data-en="Environment model">แบบจำลองสภาพแวดล้อม</strong><small data-en="Synthetic observations">ข้อมูลจำลอง</small></div>
+            <span class="graph-edge" aria-hidden="true"></span>
+            <div class="graph-node" id="node-policy"><strong data-en="Policy + safety guard">นโยบายและระบบความปลอดภัย</strong><small data-en="Local decisions">ตัดสินใจในเครื่อง</small></div>
+            <div class="feedback-label" data-en="Simulated actuator feedback ↔ environment">ผลตอบกลับจากปั๊มจำลอง ↔ สภาพแวดล้อม</div>
+            <span class="graph-edge" aria-hidden="true"></span>
+            <div class="graph-node" id="node-journal"><strong data-en="Durable offline journal">บันทึกทนต่อการขาดการเชื่อมต่อ</strong><small data-en="Stable ID + sequence">ตัวระบุและลำดับข้อมูล</small></div>
+          </div>
+          <div class="graph-bridge" id="node-network">
+            <span class="network-line" aria-hidden="true"></span>
+            <strong id="network-state">HTTP</strong>
+            <small id="network-caption">ส่งข้อมูล / รับนโยบาย</small>
+          </div>
+          <div class="graph-zone cloud-zone">
+            <div class="zone-title" data-en="Backend and management">Backend และการจัดการ</div>
+            <div class="graph-node" id="node-api"><strong>Go API</strong><small data-en="Authenticated ingestion">ตรวจสอบสิทธิ์และรับข้อมูล</small></div>
+            <span class="graph-edge" aria-hidden="true"></span>
+            <div class="graph-node" id="node-db"><strong>PostgreSQL</strong><small data-en="Idempotent transactions">ธุรกรรมป้องกันข้อมูลซ้ำ</small></div>
+            <span class="graph-edge" aria-hidden="true"></span>
+            <div class="graph-node" id="node-dashboard"><strong data-en="Management dashboard">หน้าจอจัดการ</strong><small data-en="Desired / reported state">สถานะที่ต้องการ / รายงานล่าสุด</small></div>
+          </div>
+        </div>
+        <div class="flow-detail">
+          <div><h3 id="eng-heading">โหนดประเมินข้อมูลจำลอง</h3><p id="eng-detail" aria-live="polite">แบบจำลองสร้างค่าการสังเกต โหนดประเมินนโยบายและตรวจสอบข้อจำกัดด้านความปลอดภัยก่อนจำลองการทำงาน</p></div>
+          <div class="controls">
+            <span id="eng-count" class="count">1 / 3</span>
+            <button type="button" id="eng-prev" class="button secondary" disabled data-en="Previous">ก่อนหน้า</button>
+            <button type="button" id="eng-play" class="button primary" data-en="Play scenario">เล่นสถานการณ์</button>
+            <button type="button" id="eng-next" class="button secondary" data-en="Next">ถัดไป</button>
+          </div>
+        </div>
+      </div>
+      <div class="evidence-principle">
+        <strong data-en="Evidence matters.">หลักฐานสำคัญ</strong>
+        <p data-en="A request to run a pump, a simulated model outcome, and confirmed physical water flow are different events. The dashboard must label observed, derived, and unverified information separately.">คำขอสั่งทำงานของปั๊ม ผลลัพธ์จากแบบจำลอง และการตรวจวัดน้ำไหลจริง เป็นหลักฐานคนละประเภท หน้าจอต้องระบุข้อมูลที่สังเกตได้ ข้อมูลที่ระบบประเมิน และข้อมูลที่ยังยืนยันไม่ได้แยกจากกัน</p>
+      </div>
+      <div class="actions">
+        <a class="button secondary" href="https://github.com/chankung9/smart-balcony-farming" data-en="Source repository">ดู Source repository</a>
+        <a class="button secondary" href="https://github.com/chankung9/smart-balcony-farming/blob/main/docs/architecture/STAGE5_ACCEPTANCE.md" data-en="Stage 5 acceptance evidence">เอกสารทดสอบ Stage 5</a>
+      </div>
+    </section>
+
+    <section id="progress" class="section progress-section">
+      <div class="section-heading"><div><p class="eyebrow" data-en="Project status">สถานะโครงการ</p><h2 data-en="What exists today — and what comes next">สิ่งที่พัฒนาแล้วและขั้นตอนถัดไป</h2></div></div>
+      <div class="status-grid">
+        <article><span class="pill validated" data-en="Engineering POC">POC วิศวกรรม</span><h3 data-en="Implemented and documented">พัฒนาและมีเอกสารแล้ว</h3><ul><li data-en="Go backend, PostgreSQL and management APIs">Go Backend, PostgreSQL และ Management API</li><li data-en="Deterministic simulation and autonomous virtual node">การจำลองที่ทำซ้ำได้และโหนดเสมือนอัตโนมัติ</li><li data-en="Offline journal, recovery and state reconciliation">บันทึก Offline การกู้คืน และปรับสถานะให้ตรงกัน</li><li data-en="Static partner website with Formspree integration">เว็บไซต์เชิญพันธมิตรและ Formspree</li></ul></article>
+        <article><span class="pill design" data-en="Interactive prototype">ต้นแบบโต้ตอบได้</span><h3 data-en="Product design">การออกแบบผลิตภัณฑ์</h3><ul><li data-en="Thai-first role-based user interfaces">หน้าจอแยกตามบทบาท ภาษาไทยเป็นหลัก</li><li data-en="Farm, store, logistics and customer workflows">กระบวนการฟาร์ม ร้านค้า ขนส่ง และผู้บริโภค</li><li data-en="Mock products, batch and cold-chain records">ข้อมูลจำลองสินค้า ล็อต และห่วงโซ่ความเย็น</li><li data-en="Browser-local examples, not real transactions">ตัวอย่างภายในเบราว์เซอร์ ไม่ใช่ธุรกรรมจริง</li></ul></article>
+        <article><span class="pill planned" data-en="Planned / needs validation">แผนงาน / ต้องทดสอบ</span><h3 data-en="Next engineering work">งานวิศวกรรมขั้นต่อไป</h3><ul><li data-en="Physical sensor and actuator trials">ทดสอบเซนเซอร์และอุปกรณ์ทำงานจริง</li><li data-en="Supply-chain backend and role integration">Backend ห่วงโซ่อุปทานและเชื่อมแต่ละบทบาท</li><li data-en="Real batch, inventory and logistics verification">ตรวจสอบล็อต สินค้าคงคลัง และขนส่งในสถานการณ์จริง</li><li data-en="Partner pilot and user validation">ทดลองร่วมกับพันธมิตรและผู้ใช้จริง</li></ul></article>
+      </div>
+      <div class="closing">
+        <div><h3 data-en="From a product idea to an engineering plan">จากแนวคิดผลิตภัณฑ์สู่แผนงานวิศวกรรม</h3><p data-en="The case study combines business workflows, user experience and a testable technical foundation.">กรณีศึกษานี้แสดงการเชื่อมกระบวนการธุรกิจ ประสบการณ์ผู้ใช้ และพื้นฐานวิศวกรรมที่ทดสอบได้</p></div>
+        <a class="button primary" href="../../#contact" data-en="Discuss a project">พูดคุยเรื่องโปรเจกต์</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>Worrapong Limsupreeyarat</span><a href="../../#work" data-en="← Back to portfolio">← กลับไปยัง Portfolio</a></footer>
+</body>
+</html>

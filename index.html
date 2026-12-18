@@ -40,6 +40,16 @@
     .approach p { max-width:76ch; margin-bottom:0 }
     .card { padding:clamp(1.2rem,4vw,2.5rem); background:var(--panel); border:1px solid var(--line); border-radius:14px }
     .tags { color:var(--lime); font: .85rem/1.6 monospace }
+    #work > .card + .card { margin-top:1.5rem }
+    .featured-case { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); gap:clamp(1.25rem,3vw,2rem); align-items:center }
+    .featured-case h3 { font-size:clamp(1.65rem,4vw,2.6rem); line-height:1.2; letter-spacing:-.025em }
+    .featured-case .case-state { margin:.7rem 0; font-size:.84rem; color:var(--lime) }
+    .featured-case .button { margin-top:.9rem }
+    .featured-case figure { margin:0; min-width:0 }
+    .featured-case img { width:100%; height:auto; display:block; border:1px solid var(--line); border-radius:9px }
+    .featured-case figcaption { margin-top:.5rem; color:var(--muted); font-size:.8rem }
+    @media(max-width:700px) { .featured-case { grid-template-columns:1fr } }
+
     .signal-board { margin:1.3rem 0 0; padding:clamp(.65rem,2vw,1.5rem); border:1px solid var(--line); border-radius:10px; background:#101813 radial-gradient(#344138 1px,transparent 1px) 0 0/18px 18px }
     .diagram-layout { display:grid; grid-template-columns:minmax(0,3fr) minmax(12rem,2fr); align-items:center; gap:1.5rem }
     #diagram { width:100%; height:auto; display:block }
@@ -89,7 +99,21 @@
       </div>
     </section>
     <section id="work">
-      <div class="eyebrow">02 / Selected work</div><h2 data-en="Featured project">ตัวอย่างผลงาน</h2>
+      <div class="eyebrow">02 / Selected work</div><h2 data-en="Featured projects">ตัวอย่างผลงาน</h2>
+      <article class="card featured-case" aria-labelledby="field-to-home-title">
+        <div>
+          <div class="eyebrow" data-en="Flagship case study · Agriculture">ผลงานหลัก · เทคโนโลยีการเกษตร</div>
+          <h3 id="field-to-home-title" lang="en">Field to Home</h3>
+          <p data-en="A farm-to-home ecosystem connecting producers, stores, logistics providers and customers. Smart Balcony Farming is its first engineering component, backed by an autonomous virtual node and deterministic simulation.">ออกแบบระบบธุรกิจที่เชื่อมผู้ผลิต ร้านค้า ผู้ให้บริการขนส่ง และผู้บริโภค โดยมี Smart Balcony Farming เป็นส่วนแรกของงานวิศวกรรม ผ่านการจำลองโหนด IoT อัตโนมัติและการทดสอบที่ทำซ้ำได้</p>
+          <span class="tags">Product Design · Go · PostgreSQL · IoT</span>
+          <p class="case-state" data-en="Integrated engineering POC · Supply-chain UI prototype">POC วิศวกรรมแบบบูรณาการ · ต้นแบบหน้าจอห่วงโซ่อุปทาน</p>
+          <a class="button" href="projects/field-to-home/" data-en="Explore the case study">ดูรายละเอียดผลงาน</a>
+        </div>
+        <figure>
+          <img src="projects/field-to-home/assets/prototype-overview.jpg" alt="หน้าเลือกบทบาทผู้ใช้งานของต้นแบบ Field to Home" data-alt-en="Field to Home prototype role-selection screen" width="1200" height="750" loading="lazy">
+          <figcaption data-en="Actual prototype screen · Simulated data">ภาพหน้าจอต้นแบบจริง · ข้อมูลจำลอง</figcaption>
+        </figure>
+      </article>
       <article class="card">
         <div class="eyebrow">Case study · Data integration</div><h3 lang="en">Asset Data Sync</h3>
         <p data-en="This service fetches market cap data on a schedule so teams can compare assets and rank trading pairs using the same source. If a sync fails, internal systems can still read the last stored snapshot.">ระบบดึงข้อมูลมูลค่าตลาดตามรอบเวลา เพื่อให้ทีมเปรียบเทียบสินทรัพย์และจัดลำดับคู่ซื้อขายได้จากแหล่งข้อมูลเดียวกัน หากดึงข้อมูลรอบใหม่ไม่สำเร็จ ระบบภายในยังอ่านข้อมูลที่เก็บไว้ก่อนหน้าได้</p>
@@ -199,6 +223,10 @@
         else element.textContent = text;
       });
       languageButtons.forEach(button => button.setAttribute('aria-pressed', button.lang === lang));
+      document.querySelectorAll('[data-alt-en]').forEach(image => {
+        if (!image.dataset.altTh) image.dataset.altTh = image.getAttribute('alt');
+        image.setAttribute('alt', lang === 'th' ? image.dataset.altTh : image.dataset.altEn);
+      });
       renderPlayback();
     }
     languageButtons.forEach(button => button.addEventListener('click', () => {
