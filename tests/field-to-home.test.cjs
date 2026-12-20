@@ -105,14 +105,14 @@ function harness(initialPreference = null) {
 test("initial language defaults to Thai and respects the existing portfolio preference", () => {
   const th = harness();
   assert.equal(th.document.documentElement.lang, "th");
-  assert.equal(th.id("supply-heading").textContent, "ติดตามการผลิต");
+  assert.equal(th.id("supply-heading").textContent, "ปลูกผักที่ฟาร์ม");
   const en = harness("en");
   assert.equal(en.document.documentElement.lang, "en");
-  assert.equal(en.id("supply-heading").textContent, "Monitor production");
+  assert.equal(en.id("supply-heading").textContent, "Grow at the farm");
   assert.equal(en.id("eng-heading").textContent, "Evaluate synthetic observations");
   en.language("th");
   assert.equal(en.preferences.get("worrapong-portfolio-language"), "th");
-  assert.equal(en.id("supply-heading").textContent, "ติดตามการผลิต");
+  assert.equal(en.id("supply-heading").textContent, "ปลูกผักที่ฟาร์ม");
 });
 
 test("supply journey supports every step, playback, pause, boundaries, replay", () => {
@@ -145,11 +145,11 @@ test("supply journey supports every step, playback, pause, boundaries, replay", 
 test("all five roles have three steps, bilingual labels and an evidence boundary", () => {
   const h = harness("en");
   const titles = {
-    customer: "Discover, follow and purchase",
-    farmer: "Manage production and prepare products",
-    store: "Manage stock and prepare orders",
-    agent: "Coordinate logistics",
-    driver: "Collect and deliver products",
+    customer: "Buy fresh food",
+    farmer: "Manage the farm",
+    store: "Manage the shop",
+    agent: "Plan deliveries",
+    driver: "Pick up and deliver",
   };
   for (const [key, title] of Object.entries(titles)) {
     h.choose("data-role-key", key);
@@ -201,4 +201,40 @@ test("switching scenarios and hiding the document stops playback timers", () => 
   assert.equal(h.timers.size, 0);
   assert.equal(h.id("supply-play").textContent, "Play journey");
   assert.equal(h.id("eng-play").textContent, "Play scenario");
+});
+
+test("portal links are direct, bilingual, and explain restricted access", () => {
+  const h = harness("en");
+  const url = "https://field-to-home-smart-farming.fond-hippo-4843.chatgpt.site";
+  for (const id of ["portal-hero", "portal-role"]) {
+    assert.equal(h.id(id).getAttribute("href"), url);
+    assert.equal(h.id(id).getAttribute("target"), "_blank");
+    assert.match(h.id(id).getAttribute("rel"), /noopener/);
+    assert.equal(h.id(id).textContent, "Open interactive portal ↗");
+  }
+  assert.match(h.id("portal-access").textContent, /requires authorized access/);
+  h.language("th");
+  assert.equal(h.id("portal-hero").textContent, "เปิดระบบทดลองใช้งาน ↗");
+  assert.match(h.id("portal-access").textContent, /ผู้ได้รับอนุญาต/);
+});
+
+test("technical details are collapsed by default and closing them stops playback", () => {
+  const h = harness("en");
+  const details = h.id("technical-details");
+  assert.equal(details.tag, "details");
+  assert.equal(details.hasAttribute("open"), false);
+  details.open = true;
+  h.click("eng-play");
+  assert.equal(h.timers.size, 1);
+  details.open = false;
+  details.listeners.toggle();
+  assert.equal(h.timers.size, 0);
+});
+
+test("customer workflow prioritizes products available now", () => {
+  const h = harness("en");
+  h.choose("data-role-key", "customer");
+  const headings = h.id("role-steps").children.map(li => li.children[0].textContent);
+  assert.deepEqual(headings, ["Find products", "Buy available products", "Track and receive"]);
+  assert.match(h.id("role-note").textContent, /not an order/);
 });

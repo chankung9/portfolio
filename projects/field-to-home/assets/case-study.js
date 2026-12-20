@@ -5,68 +5,68 @@ const locale = (th, en) => ({th, en});
 let language = "th";
 
 const supplySteps = [
-  {title: locale("ติดตามการผลิต", "Monitor production"), detail: locale("เกษตรกรบันทึกกิจกรรมการปลูกและติดตามสภาพแวดล้อม เพื่อเตรียมข้อมูลสำหรับล็อตสินค้าในอนาคต", "The farmer records crop activities and growing conditions to prepare traceable product information for a future batch.")},
-  {title: locale("เก็บเกี่ยวและระบุล็อต", "Harvest and identify the batch"), detail: locale("บันทึกวันเก็บเกี่ยว จำนวน และหลักฐานการคัดคุณภาพก่อนบรรจุสินค้า โดยค่าที่สังเกตและประเมินต้องแยกกัน", "Harvest date, quantity and quality-check evidence are recorded before packing. Observations and assessments remain distinct.")},
-  {title: locale("จัดสินค้าและคำสั่งซื้อ", "Manage inventory and orders"), detail: locale("ร้านค้ารับข้อมูลล็อต วางแผนสต็อกและจัดสินค้าตามคำสั่งซื้อที่ยืนยันแล้ว โดยลูกค้าสามารถค้นพบสินค้าก่อนซื้อได้", "The store receives batch information, manages inventory, and prepares confirmed orders. Customers can discover products before purchase.")},
-  {title: locale("วางแผนและจัดส่ง", "Coordinate delivery"), detail: locale("เจ้าหน้าที่จัดรอบขนส่ง คนขับรับงานและบันทึกการรับสินค้า การส่งมอบ หรือข้อยกเว้นตามจุดรับผิดชอบ", "The logistics agent plans shipments. The driver records collection, delivery and exceptions at each handoff.")},
-  {title: locale("รับสินค้าและตรวจสอบที่มา", "Receive and trace the product"), detail: locale("ลูกค้าตรวจข้อมูลแหล่งผลิตและเส้นทางของสินค้าที่ได้รับ จากนั้นให้ความคิดเห็นหรือวางแผนสั่งซื้อซ้ำ", "The customer reviews the product's available origin and journey information, then gives feedback or plans a repeat purchase.")},
+  {title: locale("ปลูกผักที่ฟาร์ม", "Grow at the farm"), detail: locale("เกษตรกรดูแลผักและบันทึกการเติบโต", "The farmer cares for the crop and records its growth.")},
+  {title: locale("เก็บเกี่ยว", "Harvest the crop"), detail: locale("บันทึกวันเก็บเกี่ยว จำนวน และผลตรวจคุณภาพที่มี", "The farmer records harvest date, quantity and available quality checks.")},
+  {title: locale("สินค้าเข้าร้าน", "Products reach the shop"), detail: locale("ร้านค้าจัดการสินค้าที่มีพร้อมขายและเตรียมคำสั่งซื้อ", "The shop manages available stock and prepares confirmed orders.")},
+  {title: locale("จัดส่งสินค้า", "Deliver the order"), detail: locale("ทีมขนส่งวางแผนรับสินค้าและส่งถึงลูกค้า", "The delivery team plans pickup and delivers to the customer.")},
+  {title: locale("ถึงบ้านคุณ", "Arrive at your home"), detail: locale("ลูกค้ารับสินค้า ดูที่มา และให้ความคิดเห็น", "The customer receives the food, reviews its available origin information and gives feedback.")},
 ];
 
 const roles = {
   customer: {
     device: locale("มือถือ", "Mobile web"),
-    title: locale("ค้นพบ ติดตาม และซื้อสินค้า", "Discover, follow and purchase"),
-    summary: locale("ให้ลูกค้าติดตามแหล่งผลิตและประวัติสินค้า ก่อนตัดสินใจสั่งซื้อผ่านช่องทางที่เหมาะสม", "Help customers follow farms and product history before choosing a purchase channel."),
+    title: locale("ซื้ออาหารสด", "Buy fresh food"),
+    summary: locale("เลือกซื้อสินค้าที่พร้อมขายและดูที่มาของอาหาร", "Shop for available products and see where the food comes from."),
     steps: [
-      [locale("ค้นพบสินค้า", "Discover products"), locale("ดูข้อมูลฟาร์ม สินค้า และกิจกรรมการผลิต", "Browse farms, products and production activity.")],
-      [locale("เก็บความสนใจ", "Save your interests"), locale("บันทึกสินค้าไว้ใน Pin & Bucket ติดตามการเติบโตและการเก็บเกี่ยว", "Save products in Pin & Bucket, follow growth and receive harvest updates.")],
-      [locale("ซื้อและติดตาม", "Purchase and track"), locale("เลือกช่องทางซื้อ ยืนยันคำสั่งซื้อ ติดตามสถานะและประเมินหลังรับสินค้า", "Choose a purchase channel, confirm the order, track its progress and review after receipt.")],
+      [locale("เลือกสินค้า", "Find products"), locale("ค้นหาสินค้าที่พร้อมขายและดูข้อมูลฟาร์ม", "Search available products and view farm information.")],
+      [locale("ซื้อสินค้าที่พร้อมขาย", "Buy available products"), locale("เลือกช่องทางซื้อและยืนยันคำสั่งซื้อ", "Choose a purchase channel and confirm the order.")],
+      [locale("ติดตามและรับสินค้า", "Track and receive"), locale("ดูสถานะจัดส่ง รับสินค้า และให้ความคิดเห็น", "Track delivery, receive the order and leave feedback.")],
     ],
-    note: locale("การ Pin แสดงความสนใจเท่านั้น ไม่ใช่คำสั่งซื้อที่ยืนยันแล้ว", "A pin is a signal of interest, not a confirmed order."),
+    note: locale("ติดตามสินค้าที่ยังไม่พร้อมขายไว้ได้ การบันทึกความสนใจไม่ใช่คำสั่งซื้อ", "You can follow products that are not ready to sell. Saving your interest is not an order."),
   },
   farmer: {
     device: locale("คอมพิวเตอร์ / มือถือ", "PC / mobile web"),
-    title: locale("จัดการการผลิตและเตรียมสินค้า", "Manage production and prepare products"),
-    summary: locale("เชื่อมข้อมูลสภาพแวดล้อม แผนการผลิต และการบันทึกกิจกรรม เพื่อส่งต่อข้อมูลที่ตรวจสอบได้", "Connect environmental observations, production plans and activity records to prepare verifiable information."),
+    title: locale("ดูแลฟาร์มและเตรียมสินค้า", "Manage the farm"),
+    summary: locale("รู้ว่าต้องทำอะไรในฟาร์ม และเตรียมข้อมูลก่อนส่งสินค้า", "Know what needs doing and prepare information before sending products."),
     steps: [
-      [locale("ดูแผนการผลิต", "Review the production plan"), locale("ติดตามงานที่ต้องทำและสภาพพืชหรือสัตว์ในแต่ละรอบ", "Review production tasks and growing or animal conditions for each cycle.")],
-      [locale("บันทึกการสังเกต", "Record observations"), locale("บันทึกกิจกรรมและข้อมูลที่วัดได้ แยกจากผลประเมินของระบบ", "Record activities and measurements separately from system assessments.")],
-      [locale("เตรียมล็อตสินค้า", "Prepare a product batch"), locale("ระบุจำนวนและผลคัดคุณภาพ ก่อนส่งข้อมูลสินค้าให้ร้านค้า", "Record batch quantities and quality checks before handing product information to the store.")],
+      [locale("ดูงานวันนี้", "Check today's tasks"), locale("ดูแผนการผลิตและสภาพพืชหรือสัตว์", "Check the production plan and crop or animal conditions.")],
+      [locale("บันทึกการดูแล", "Record farm activity"), locale("บันทึกสิ่งที่วัดได้และสิ่งที่ได้ทำ", "Record actual measurements and completed activities.")],
+      [locale("เตรียมสินค้า", "Prepare products"), locale("บันทึกจำนวนและผลตรวจคุณภาพที่มี เพื่อส่งต่อให้ร้านค้า", "Record quantities and available quality checks for the shop.")],
     ],
-    note: locale("ระบบเซนเซอร์และอุปกรณ์จริงยังต้องผ่านการทดสอบภาคสนาม", "Physical sensors and actuators still require field validation."),
+    note: locale("เซนเซอร์และอุปกรณ์จริงยังต้องทดสอบในฟาร์ม", "Physical devices still need farm trials."),
   },
   store: {
     device: locale("คอมพิวเตอร์ (แนวทาง)", "PC web (proposed)"),
-    title: locale("จัดการสต็อกและเตรียมคำสั่งซื้อ", "Manage stock and prepare orders"),
-    summary: locale("ช่วยร้านค้าเชื่อมข้อมูลล็อตจากผู้ผลิตเข้ากับสต็อกและการจัดสินค้า", "Connect producer batch information to inventory and fulfillment workflows."),
+    title: locale("จัดการสินค้าและคำสั่งซื้อ", "Manage the shop"),
+    summary: locale("ดูว่าสินค้ามาจากไหน มีเหลือเท่าไร และต้องจัดส่งอะไร", "See where products come from, what is in stock and what needs delivery."),
     steps: [
-      [locale("รับข้อมูลสินค้า", "Receive product information"), locale("ตรวจข้อมูลล็อต จำนวน และหลักฐานคุณภาพที่มี", "Review batch identifiers, quantities and available quality evidence.")],
-      [locale("จัดการสต็อก", "Manage inventory"), locale("แยกสินค้าที่มีอยู่และสินค้าที่จัดสรรให้คำสั่งซื้อแล้ว", "Distinguish available stock from quantities assigned to confirmed orders.")],
-      [locale("เตรียมจัดส่ง", "Prepare fulfillment"), locale("จัดสินค้าและส่งรายละเอียดที่จำเป็นไปยังเจ้าหน้าที่ขนส่ง", "Prepare products and pass necessary shipment details to the logistics agent.")],
+      [locale("รับสินค้า", "Receive products"), locale("ตรวจข้อมูลสินค้า จำนวน และที่มา", "Review product details, quantity and origin.")],
+      [locale("จัดการสินค้าที่มี", "Manage stock"), locale("แยกสินค้าที่พร้อมขายจากสินค้าที่ถูกจองในคำสั่งซื้อแล้ว", "Separate available stock from stock assigned to confirmed orders.")],
+      [locale("เตรียมส่งสินค้า", "Prepare delivery"), locale("จัดสินค้าที่ลูกค้าสั่งและส่งข้อมูลให้ทีมขนส่ง", "Pack confirmed orders and share shipment information with the delivery team.")],
     ],
-    note: locale("ข้อมูลสต็อกในต้นแบบเป็นข้อมูลจำลอง ไม่ใช่สินค้าคงคลังจริง", "Prototype inventory records are simulated, not live stock."),
+    note: locale("ตัวอย่างสต็อกเป็นข้อมูลจำลอง", "Stock records are simulated."),
   },
   agent: {
     device: locale("คอมพิวเตอร์", "PC web"),
-    title: locale("บริหารงานขนส่ง", "Coordinate logistics"),
-    summary: locale("วางแผนการรับและจัดส่งสินค้าให้เหมาะสมกับผู้รับผิดชอบและข้อกำหนดของสินค้า", "Plan pickup and delivery around assigned staff and product handling requirements."),
+    title: locale("วางแผนการจัดส่ง", "Plan deliveries"),
+    summary: locale("จัดรอบและมอบหมายงานให้คนขับ", "Plan shipments and assign drivers."),
     steps: [
-      [locale("ตรวจรายการขนส่ง", "Review shipment requests"), locale("ดูต้นทาง ปลายทาง ล็อตสินค้า และข้อกำหนดที่เกี่ยวข้อง", "Review origin, destination, batch reference and handling requirements.")],
-      [locale("มอบหมายงาน", "Assign delivery work"), locale("วางแผนรอบและส่งงานให้คนขับที่รับผิดชอบ", "Plan a shipment and assign it to the responsible driver.")],
-      [locale("ติดตามสถานะและข้อยกเว้น", "Monitor status and exceptions"), locale("ติดตามการรับสินค้า การจัดส่ง และรายการที่ต้องแก้ไข", "Track collection, delivery and exceptions requiring resolution.")],
+      [locale("ดูรายการจัดส่ง", "Review shipments"), locale("ดูจุดรับ จุดส่ง และข้อกำหนดของสินค้า", "Check pickup, destination and handling needs.")],
+      [locale("มอบหมายคนขับ", "Assign a driver"), locale("วางแผนเที่ยวรถและส่งงานให้คนขับ", "Plan the trip and assign a driver.")],
+      [locale("ติดตามการจัดส่ง", "Track deliveries"), locale("ดูสถานะและปัญหาที่ต้องแก้ไข", "Check delivery status and reported problems.")],
     ],
-    note: locale("ข้อมูลขนส่งและห่วงโซ่ความเย็นในต้นแบบเป็นข้อมูลจำลอง", "Transport and cold-chain records in the prototype are simulated."),
+    note: locale("ข้อมูลขนส่งเป็นข้อมูลจำลอง", "Delivery records are simulated."),
   },
   driver: {
     device: locale("แท็บเล็ต", "Tablet web"),
-    title: locale("รับงานและยืนยันการส่งมอบ", "Collect and deliver products"),
-    summary: locale("ให้คนขับใช้งานหน้าจอที่เหมาะกับแท็บเล็ตระหว่างปฏิบัติงานขนส่ง", "Give the driver a tablet-oriented workflow for shipment handoffs."),
+    title: locale("รับและส่งสินค้า", "Pick up and deliver"),
+    summary: locale("ดูงานขนส่งและบันทึกการส่งมอบบนแท็บเล็ต", "View delivery tasks and record handoffs on a tablet."),
     steps: [
-      [locale("เปิดงานที่ได้รับมอบหมาย", "Open an assigned task"), locale("ตรวจจุดรับสินค้า ปลายทาง และรายการขนส่ง", "Review pickup, destination and shipment details.")],
-      [locale("บันทึกการรับสินค้า", "Record collection"), locale("ยืนยันล็อตที่รับและบันทึกปัญหาที่พบ", "Record which batch was collected and any observed exceptions.")],
-      [locale("ส่งมอบสินค้า", "Record delivery"), locale("บันทึกสถานะส่งมอบพร้อมหลักฐานที่กำหนด หรือระบุเหตุที่ยังไม่สำเร็จ", "Record the delivery state and required evidence, or note why delivery remains incomplete.")],
+      [locale("ดูงานที่ได้รับ", "Open a task"), locale("ดูจุดรับ จุดส่ง และรายการสินค้า", "Check pickup, destination and products.")],
+      [locale("รับสินค้า", "Pick up"), locale("บันทึกสินค้าที่รับและแจ้งปัญหา", "Record the collected products and report problems.")],
+      [locale("ส่งถึงลูกค้า", "Deliver"), locale("บันทึกผลการส่งมอบพร้อมหลักฐานที่กำหนด", "Record the delivery outcome and required evidence.")],
     ],
-    note: locale("ต้นแบบยังไม่ได้เชื่อมต่อระบบติดตามรถหรืออุปกรณ์จริง", "The prototype does not connect to live vehicle tracking or physical devices."),
+    note: locale("ยังไม่ได้เชื่อมระบบติดตามรถจริง", "Live vehicle tracking is not connected."),
   },
 };
 
@@ -235,6 +235,12 @@ scenarioButtons.forEach(button => button.addEventListener("click", () => {
 byId("eng-prev").addEventListener("click", () => selectStep("engineering", state.engineering.index - 1));
 byId("eng-next").addEventListener("click", () => selectStep("engineering", state.engineering.index + 1));
 byId("eng-play").addEventListener("click", () => togglePlayback("engineering"));
+byId("technical-details").addEventListener("toggle", () => {
+  if (!byId("technical-details").open) {
+    pause("engineering");
+    renderEngineering();
+  }
+});
 languageButtons.forEach(button => button.addEventListener("click", () => {
   setLanguage(button.lang);
   try { localStorage.setItem(preferenceKey, language); } catch {}
