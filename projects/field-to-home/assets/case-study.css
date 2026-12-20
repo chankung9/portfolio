@@ -176,3 +176,14 @@ p { color: var(--muted); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Make the public story easy to scan while retaining the full technical case. */
+.portal-access { font-size: .87rem; line-height: 1.5; }
+.demo-callout { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-top: 1.25rem; padding: clamp(1rem, 3vw, 1.5rem); border: 1px solid #526359; background: var(--surface); border-radius: 10px; }
+.demo-callout p { margin-top: .35rem; font-size: .94rem; }
+.technical-details { border: 1px solid var(--line); border-radius: 10px; background: var(--surface-deep); }
+.technical-details summary { cursor: pointer; padding: 1.1rem 1.25rem; color: var(--lime); font-weight: 650; }
+.technical-details summary:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
+.technical-details[open] summary { border-bottom: 1px solid var(--line); }
+.technical-content { padding: clamp(.85rem, 2.5vw, 1.5rem); }
+.final-contact .closing { border-top: 0; padding-top: 0; margin-top: 0; }
